@@ -8,11 +8,7 @@ public class Program
 		
 		for (int i=0; i <= filas; i++)
 		{
-			for (int j=0; j <= i; j++)
-			{
-				Console.Write("*");
-			}
-			Console.WriteLine();
+            Console.WriteLine(new string('*', i));
 		} 
 	}
 }

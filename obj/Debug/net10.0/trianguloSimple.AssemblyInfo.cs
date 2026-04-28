@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("trianguloSimple")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4525c237eedf7d181fe8364f0573e1b00b322af1")]
 [assembly: System.Reflection.AssemblyProductAttribute("trianguloSimple")]
 [assembly: System.Reflection.AssemblyTitleAttribute("trianguloSimple")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
