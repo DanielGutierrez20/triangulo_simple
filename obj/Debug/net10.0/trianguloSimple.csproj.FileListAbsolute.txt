@@ -1,0 +1,14 @@
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\bin\Debug\net10.0\trianguloSimple.exe
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\bin\Debug\net10.0\trianguloSimple.deps.json
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\bin\Debug\net10.0\trianguloSimple.runtimeconfig.json
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\bin\Debug\net10.0\trianguloSimple.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\bin\Debug\net10.0\trianguloSimple.pdb
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.GeneratedMSBuildEditorConfig.editorconfig
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.AssemblyInfoInputs.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.AssemblyInfo.cs
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.csproj.CoreCompileInputs.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\refint\trianguloSimple.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.pdb
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\trianguloSimple.genruntimeconfig.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\TRIANGULO_SIMPLE\trianguloSimple\obj\Debug\net10.0\ref\trianguloSimple.dll
